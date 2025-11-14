@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Random Simpsons Episode</title>
+
+  <!-- Fuente elegante (Inter) -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #fafafa;
+      --card: #ffffff;
+      --text: #222;
+      --accent: #ffcc00;
+      --accent-hover: #e5b700;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #1a1a1a;
+        --card: #2b2b2b;
+        --text: #eee;
+        --accent: #ffdd33;
+        --accent-hover: #ffcc00;
+      }
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Inter', sans-serif;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 480px;
+      background: var(--card);
+      padding: 35px;
+      border-radius: 18px;
+      box-shadow: 0 8px 30px rgba(0,0,0,0.15);
+      text-align: center;
+      animation: fadeIn 0.4s ease;
+    }
+
+    h1 {
+      font-size: 26px;
+      font-weight: 600;
+      margin-bottom: 25px;
+    }
+
+    button {
+      background: var(--accent);
+      color: #000;
+      border: none;
+      padding: 15px 25px;
+      font-size: 17px;
+      border-radius: 12px;
+      cursor: pointer;
+      font-weight: 600;
+      transition: 0.2s ease;
+    }
+
+    button:hover {
+      background: var(--accent-hover);
+      transform: translateY(-2px);
+    }
+
+    #result {
+      margin-top: 30px;
+      font-size: 17px;
+      text-align: left;
+      background: rgba(255,255,255,0.03);
+      padding: 20px;
+      border-radius: 12px;
+      opacity: 0;
+      transform: translateY(10px);
+      transition: 0.3s ease;
+      line-height: 1.6;
+    }
+
+    #result.show {
+      opacity: 1;
+      transform: translateY(0px);
+    }
+
+    a {
+      display: inline-block;
+      margin-top: 15px;
+      color: var(--accent);
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+    <h1>🎲 Capítulo Random de Los Simpson</h1>
+
+    <button id="btn">Elegir episodio</button>
+
+    <div id="result"></div>
+  </div>
+
+  <script>
+  let episodes = [];
+  let maxNumber = 1;
+
+  // Cargar JSON
+  fetch("episodes.json")
+    .then(res => res.json())
+    .then(data => {
+      episodes = data;
+
+      // Calcular número máximo
+      maxNumber = Math.max(...episodes.map(ep => ep.number));
+      console.log("Número máximo encontrado:", maxNumber);
+    });
+
+  document.getElementById("btn").onclick = () => {
+    if (episodes.length === 0) return;
+
+    // Número random entre 1 y maxNumber
+    const randomNum = Math.floor(Math.random() * maxNumber) + 1;
+
+    // Buscar episodio que tenga ese "number"
+    const ep = episodes.find(e => e.number === randomNum);
+
+    if (!ep) {
+      alert("No se encontró un episodio con number = " + randomNum);
+      return;
+    }
+
+const html = `
+  <b>Temporada:</b> ${ep.season}<br>
+  <b>Episodio:</b> ${ep.episode}<br><br>
+
+  <b>Título (Hispanoamérica):</b><br>${ep["title hisp"]}<br><br>
+
+  <b>Título en Inglés:</b><br>${ep["title eng"]}<br><br>
+
+  <b>Fecha:</b> ${ep.air_date} ${ep.year}<br><br>
+
+  <a target="_blank"
+    href="https://simpsonizados.me/cap/los-simpson-${ep.season}x${ep.episode}/">
+    Ver episodio en Simpsonizados ▶️
+  </a>
+`;
+
+    const box = document.getElementById("result");
+    box.innerHTML = html;
+    box.classList.add("show");
+  };
+</script>
+
+</body>
+</html>

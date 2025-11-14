@@ -1,0 +1,1282 @@
+[
+ {
+  "id": 101,
+  "season": 1,
+  "episode": 1,
+  "number": 1,
+  "title hisp": "Especial de Navidad",
+  "title eng": "Simpsons Roasting On An Open Fire: The Simpson's Christmas Special",
+  "air_date": "17 de diciembre",
+  "year": 1989
+ },
+ {
+  "id": 102,
+  "season": 1,
+  "episode": 2,
+  "number": 2,
+  "title hisp": "Bart es un genio",
+  "title eng": "Bart the Genius",
+  "air_date": "14 de enero",
+  "year": 1990
+ },
+ {
+  "id": 103,
+  "season": 1,
+  "episode": 3,
+  "number": 3,
+  "title hisp": "La odisea de Homero",
+  "title eng": "Homer's Odyssey",
+  "air_date": "21 de enero",
+  "year": 1990
+ },
+ {
+  "id": 104,
+  "season": 1,
+  "episode": 4,
+  "number": 4,
+  "title hisp": "Una familia modelo",
+  "title eng": "There's No Disgrace Like Home",
+  "air_date": "28 de enero",
+  "year": 1990
+ },
+ {
+  "id": 105,
+  "season": 1,
+  "episode": 5,
+  "number": 5,
+  "title hisp": "El general Bart",
+  "title eng": "Bart the General",
+  "air_date": "4 de febrero",
+  "year": 1990
+ },
+ {
+  "id": 106,
+  "season": 1,
+  "episode": 6,
+  "number": 6,
+  "title hisp": "La depresión de Lisa",
+  "title eng": "Moaning Lisa",
+  "air_date": "11 de febrero",
+  "year": 1990
+ },
+ {
+  "id": 107,
+  "season": 1,
+  "episode": 7,
+  "number": 7,
+  "title hisp": "La llamada de los Simpson",
+  "title eng": "The Call of the Simpsons",
+  "air_date": "18 de febrero",
+  "year": 1990
+ },
+ {
+  "id": 108,
+  "season": 1,
+  "episode": 8,
+  "number": 8,
+  "title hisp": "El héroe sin cabeza",
+  "title eng": "The Telltale Head",
+  "air_date": "25 de febrero",
+  "year": 1990
+ },
+ {
+  "id": 109,
+  "season": 1,
+  "episode": 9,
+  "number": 9,
+  "title hisp": "Un momento de decisión",
+  "title eng": "Life on the Fast Lane",
+  "air_date": "18 de marzo",
+  "year": 1990
+ },
+ {
+  "id": 110,
+  "season": 1,
+  "episode": 10,
+  "number": 10,
+  "title hisp": "La correría de Homero",
+  "title eng": "Homer's Night Out",
+  "air_date": "25 de marzo",
+  "year": 1990
+ },
+ {
+  "id": 111,
+  "season": 1,
+  "episode": 11,
+  "number": 11,
+  "title hisp": "Intercambio cultural",
+  "title eng": "The Crepes Of Wrath",
+  "air_date": "15 de abril",
+  "year": 1990
+ },
+ {
+  "id": 112,
+  "season": 1,
+  "episode": 12,
+  "number": 12,
+  "title hisp": "Krusty va a la cárcel",
+  "title eng": "Krusty Gets Busted",
+  "air_date": "29 de abril",
+  "year": 1990
+ },
+ {
+  "id": 113,
+  "season": 1,
+  "episode": 13,
+  "number": 13,
+  "title hisp": "Una noche encantadora",
+  "title eng": "Some Enchanted Evening",
+  "air_date": "13 de mayo",
+  "year": 1990
+ },
+ {
+  "id": 201,
+  "season": 2,
+  "episode": 1,
+  "number": 14,
+  "title hisp": "Bart Reprueba",
+  "title eng": "Bart Gets An F",
+  "air_date": "11 de octubre",
+  "year": 1990
+ },
+ {
+  "id": 202,
+  "season": 2,
+  "episode": 2,
+  "number": 15,
+  "title hisp": "Simpson y Dalila",
+  "title eng": "Simpson and Delilah",
+  "air_date": "18 de octubre",
+  "year": 1990
+ },
+ {
+  "id": 203,
+  "season": 2,
+  "episode": 3,
+  "number": 16,
+  "title hisp": "El Especial de Noche de Brujas de Los Simpson",
+  "title eng": "Treehouse of Horror",
+  "air_date": "25 de octubre",
+  "year": 1990
+ },
+ {
+  "id": 204,
+  "season": 2,
+  "episode": 4,
+  "number": 17,
+  "title hisp": "Dos Autos en Cada Cochera, Tres Ojos en Cada Pez",
+  "title eng": "Two Cars In Every Garage And Three Eyes On Every Fish",
+  "air_date": "1 de noviembre",
+  "year": 1990
+ },
+ {
+  "id": 205,
+  "season": 2,
+  "episode": 5,
+  "number": 18,
+  "title hisp": "Homero, el Animador",
+  "title eng": "Dancin' Homer",
+  "air_date": "8 de noviembre",
+  "year": 1990
+ },
+ {
+  "id": 206,
+  "season": 2,
+  "episode": 6,
+  "number": 19,
+  "title hisp": "La Sociedad de los Golfistas Muertos",
+  "title eng": "Dead Putting Society",
+  "air_date": "15 de noviembre",
+  "year": 1990
+ },
+ {
+  "id": 207,
+  "season": 2,
+  "episode": 7,
+  "number": 20,
+  "title hisp": "Bart Contra el Día de Gracias",
+  "title eng": "Bart Vs. Thanksgiving",
+  "air_date": "22 de noviembre",
+  "year": 1990
+ },
+ {
+  "id": 208,
+  "season": 2,
+  "episode": 8,
+  "number": 21,
+  "title hisp": "Bart, el Temerario",
+  "title eng": "Bart The Daredevil",
+  "air_date": "6 de diciembre",
+  "year": 1990
+ },
+ {
+  "id": 209,
+  "season": 2,
+  "episode": 9,
+  "number": 22,
+  "title hisp": "Tomy, Daly y Marge",
+  "title eng": "Itchy & Scratchy & Marge",
+  "air_date": "20 de diciembre",
+  "year": 1990
+ },
+ {
+  "id": 210,
+  "season": 2,
+  "episode": 10,
+  "number": 23,
+  "title hisp": "Bart es Atropellado",
+  "title eng": "Bart Gets Hit By A Car",
+  "air_date": "10 de enero",
+  "year": 1991
+ },
+ {
+  "id": 211,
+  "season": 2,
+  "episode": 11,
+  "number": 24,
+  "title hisp": "Aviso de Muerte",
+  "title eng": "One Fish, Two Fish, Blowfish, Bluefish",
+  "air_date": "24 de enero",
+  "year": 1991
+ },
+ {
+  "id": 212,
+  "season": 2,
+  "episode": 12,
+  "number": 25,
+  "title hisp": "Los Años que Vivimos",
+  "title eng": "The Way We Was",
+  "air_date": "31 de enero",
+  "year": 1991
+ },
+ {
+  "id": 213,
+  "season": 2,
+  "episode": 13,
+  "number": 26,
+  "title hisp": "No Robarás",
+  "title eng": "Homer vs. Lisa and the 8th Commandment",
+  "air_date": "7 de febrero",
+  "year": 1991
+ },
+ {
+  "id": 214,
+  "season": 2,
+  "episode": 14,
+  "number": 27,
+  "title hisp": "El Último Tren",
+  "title eng": "Principal Charming",
+  "air_date": "14 de febrero",
+  "year": 1991
+ },
+ {
+  "id": 215,
+  "season": 2,
+  "episode": 15,
+  "number": 28,
+  "title hisp": "¿Dónde Estás Hermano Mío?",
+  "title eng": "Oh Brother, Where Art Thou?",
+  "air_date": "21 de febrero",
+  "year": 1991
+ },
+ {
+  "id": 216,
+  "season": 2,
+  "episode": 16,
+  "number": 29,
+  "title hisp": "El Perro de Bart Reprueba",
+  "title eng": "Bart's Dog Gets An F",
+  "air_date": "7 de marzo",
+  "year": 1991
+ },
+ {
+  "id": 217,
+  "season": 2,
+  "episode": 17,
+  "number": 30,
+  "title hisp": "Nuestros Años Felices",
+  "title eng": "Old Money",
+  "air_date": "28 de marzo",
+  "year": 1991
+ },
+ {
+  "id": 218,
+  "season": 2,
+  "episode": 18,
+  "number": 31,
+  "title hisp": "Pinceles con Alma",
+  "title eng": "Brush With Greatness",
+  "air_date": "11 de abril",
+  "year": 1991
+ },
+ {
+  "id": 219,
+  "season": 2,
+  "episode": 19,
+  "number": 32,
+  "title hisp": "El Sustituto de Lisa",
+  "title eng": "Lisa's Substitute",
+  "air_date": "25 de abril",
+  "year": 1991
+ },
+ {
+  "id": 220,
+  "season": 2,
+  "episode": 20,
+  "number": 33,
+  "title hisp": "La Guerra de Los Simpson",
+  "title eng": "The War of the Simpsons",
+  "air_date": "2 de mayo",
+  "year": 1991
+ },
+ {
+  "id": 221,
+  "season": 2,
+  "episode": 21,
+  "number": 34,
+  "title hisp": "Tres Hombres y una Historieta",
+  "title eng": "Three Men And A Comic Book",
+  "air_date": "9 de mayo",
+  "year": 1991
+ },
+ {
+  "id": 222,
+  "season": 2,
+  "episode": 22,
+  "number": 35,
+  "title hisp": "Sangre Nueva",
+  "title eng": "Blood Feud",
+  "air_date": "11 de julio",
+  "year": 1991
+ },
+ {
+  "id": 301,
+  "season": 3,
+  "episode": 1,
+  "number": 36,
+  "title hisp": "Papá está loco",
+  "title eng": "Stark Raving Dad",
+  "air_date": "19 de septiembre",
+  "year": 1991
+ },
+ {
+  "id": 302,
+  "season": 3,
+  "episode": 2,
+  "number": 37,
+  "title hisp": "El patriotismo de Lisa",
+  "title eng": "Mr. Lisa Goes to Washington",
+  "air_date": "26 de septiembre",
+  "year": 1991
+ },
+ {
+  "id": 303,
+  "season": 3,
+  "episode": 3,
+  "number": 38,
+  "title hisp": "El día que cayó Flanders",
+  "title eng": "When Flanders Failed",
+  "air_date": "3 de octubre",
+  "year": 1991
+ },
+ {
+  "id": 304,
+  "season": 3,
+  "episode": 4,
+  "number": 39,
+  "title hisp": "El pequeño padrino",
+  "title eng": "Bart the Murderer",
+  "air_date": "10 de octubre",
+  "year": 1991
+ },
+ {
+  "id": 305,
+  "season": 3,
+  "episode": 5,
+  "number": 40,
+  "title hisp": "Homero al diccionario",
+  "title eng": "Homer Defined",
+  "air_date": "17 de octubre",
+  "year": 1991
+ },
+ {
+  "id": 306,
+  "season": 3,
+  "episode": 6,
+  "number": 41,
+  "title hisp": "De tal padre, tal payaso",
+  "title eng": "Like Father, Like Clown",
+  "air_date": "24 de octubre",
+  "year": 1991
+ },
+ {
+  "id": 307,
+  "season": 3,
+  "episode": 7,
+  "number": 42,
+  "title hisp": "Especial de día de brujas de los Simpson II",
+  "title eng": "Treehouse of Horror II",
+  "air_date": "31 de octubre",
+  "year": 1991
+ },
+ {
+  "id": 308,
+  "season": 3,
+  "episode": 8,
+  "number": 43,
+  "title hisp": "El pony de Lisa",
+  "title eng": "Lisa's Pony",
+  "air_date": "7 de noviembre",
+  "year": 1991
+ },
+ {
+  "id": 309,
+  "season": 3,
+  "episode": 9,
+  "number": 44,
+  "title hisp": "Tardes de trueno",
+  "title eng": "Saturdays of Thunder",
+  "air_date": "14 de noviembre",
+  "year": 1991
+ },
+ {
+  "id": 310,
+  "season": 3,
+  "episode": 10,
+  "number": 45,
+  "title hisp": "Llamarada Moe",
+  "title eng": "Flaming Moe's",
+  "air_date": "21 de noviembre",
+  "year": 1991
+ },
+ {
+  "id": 311,
+  "season": 3,
+  "episode": 11,
+  "number": 46,
+  "title hisp": "Burns y los alemanes",
+  "title eng": "Burns Verkaufen der Kraftwerk",
+  "air_date": "5 de diciembre",
+  "year": 1991
+ },
+ {
+  "id": 312,
+  "season": 3,
+  "episode": 12,
+  "number": 47,
+  "title hisp": "Me casé con Marge",
+  "title eng": "I Married Marge",
+  "air_date": "26 de diciembre",
+  "year": 1991
+ },
+ {
+  "id": 313,
+  "season": 3,
+  "episode": 13,
+  "number": 48,
+  "title hisp": "Bart y la radio",
+  "title eng": "Radio Bart",
+  "air_date": "9 de enero",
+  "year": 1992
+ },
+ {
+  "id": 314,
+  "season": 3,
+  "episode": 14,
+  "number": 49,
+  "title hisp": "Los pronósticos de Lisa",
+  "title eng": "Lisa the Greek",
+  "air_date": "23 de enero",
+  "year": 1992
+ },
+ {
+  "id": 315,
+  "season": 3,
+  "episode": 15,
+  "number": 50,
+  "title hisp": "Homero se queda solo",
+  "title eng": "Homer Alone",
+  "air_date": "6 de febrero",
+  "year": 1992
+ },
+ {
+  "id": 316,
+  "season": 3,
+  "episode": 16,
+  "number": 51,
+  "title hisp": "Bart, el amante",
+  "title eng": "Bart the Lover",
+  "air_date": "13 de febrero",
+  "year": 1992
+ },
+ {
+  "id": 317,
+  "season": 3,
+  "episode": 17,
+  "number": 52,
+  "title hisp": "Homero al bat",
+  "title eng": "Homer at the Bat",
+  "air_date": "20 de febrero",
+  "year": 1992
+ },
+ {
+  "id": 318,
+  "season": 3,
+  "episode": 18,
+  "number": 53,
+  "title hisp": "Vocaciones distintas",
+  "title eng": "Separate Vocations",
+  "air_date": "27 de febrero",
+  "year": 1992
+ },
+ {
+  "id": 319,
+  "season": 3,
+  "episode": 19,
+  "number": 54,
+  "title hisp": "Nuestro mejor amigo",
+  "title eng": "Dog of Death",
+  "air_date": "12 de marzo",
+  "year": 1992
+ },
+ {
+  "id": 320,
+  "season": 3,
+  "episode": 20,
+  "number": 55,
+  "title hisp": "Homero el campirano",
+  "title eng": "Colonel Homer",
+  "air_date": "26 de marzo",
+  "year": 1992
+ },
+ {
+  "id": 321,
+  "season": 3,
+  "episode": 21,
+  "number": 56,
+  "title hisp": "El viudo negro",
+  "title eng": "Black Widower",
+  "air_date": "9 de abril",
+  "year": 1992
+ },
+ {
+  "id": 322,
+  "season": 3,
+  "episode": 22,
+  "number": 57,
+  "title hisp": "El rock de Otto",
+  "title eng": "The Otto Show",
+  "air_date": "23 de abril",
+  "year": 1992
+ },
+ {
+  "id": 323,
+  "season": 3,
+  "episode": 23,
+  "number": 58,
+  "title hisp": "Milhouse se enamora",
+  "title eng": "Bart's Friend Falls in Love",
+  "air_date": "7 de mayo",
+  "year": 1992
+ },
+ {
+  "id": 324,
+  "season": 3,
+  "episode": 24,
+  "number": 59,
+  "title hisp": "Él es mi hermano",
+  "title eng": "Brother, Can You Spare Two Dimes?",
+  "air_date": "27 de agosto",
+  "year": 1992
+ },
+ {
+  "id": 401,
+  "season": 4,
+  "episode": 1,
+  "number": 60,
+  "title hisp": "Kampo Krusty",
+  "title eng": "Kamp Krusty",
+  "air_date": "24 de septiembre",
+  "year": 1992
+ },
+ {
+  "id": 402,
+  "season": 4,
+  "episode": 2,
+  "number": 61,
+  "title hisp": "Un tranvía llamado Marge",
+  "title eng": "A Streetcar Named Marge",
+  "air_date": "1 de octubre",
+  "year": 1992
+ },
+ {
+  "id": 403,
+  "season": 4,
+  "episode": 3,
+  "number": 62,
+  "title hisp": "Homero hereje",
+  "title eng": "Homer the Heretic",
+  "air_date": "8 de octubre",
+  "year": 1992
+ },
+ {
+  "id": 404,
+  "season": 4,
+  "episode": 4,
+  "number": 63,
+  "title hisp": "La reina de la belleza",
+  "title eng": "Lisa the Beauty Queen",
+  "air_date": "15 de octubre",
+  "year": 1992
+ },
+ {
+  "id": 405,
+  "season": 4,
+  "episode": 5,
+  "number": 64,
+  "title hisp": "Especial Simpson de noche de brujas III",
+  "title eng": "Treehouse of Horror III",
+  "air_date": "29 de octubre",
+  "year": 1992
+ },
+ {
+  "id": 406,
+  "season": 4,
+  "episode": 6,
+  "number": 65,
+  "title hisp": "Tomy y Daly: La película",
+  "title eng": "Itchy & Scratchy: The Movie",
+  "air_date": "3 de noviembre",
+  "year": 1992
+ },
+ {
+  "id": 407,
+  "season": 4,
+  "episode": 7,
+  "number": 66,
+  "title hisp": "Marge consigue empleo",
+  "title eng": "Marge Gets a Job",
+  "air_date": "5 de noviembre",
+  "year": 1992
+ },
+ {
+  "id": 408,
+  "season": 4,
+  "episode": 8,
+  "number": 67,
+  "title hisp": "La chica nueva",
+  "title eng": "New Kid on the Block",
+  "air_date": "12 de noviembre",
+  "year": 1992
+ },
+ {
+  "id": 409,
+  "season": 4,
+  "episode": 9,
+  "number": 68,
+  "title hisp": "Don Barredora",
+  "title eng": "Mr. Plow",
+  "air_date": "19 de noviembre",
+  "year": 1992
+ },
+ {
+  "id": 410,
+  "season": 4,
+  "episode": 10,
+  "number": 69,
+  "title hisp": "La primera palabra de Maggie",
+  "title eng": "Lisa's First Word",
+  "air_date": "3 de diciembre",
+  "year": 1992
+ },
+ {
+  "id": 411,
+  "season": 4,
+  "episode": 11,
+  "number": 70,
+  "title hisp": "El gran corazón de Homero",
+  "title eng": "Homer's Triple Bypass",
+  "air_date": "17 de diciembre",
+  "year": 1992
+ },
+ {
+  "id": 412,
+  "season": 4,
+  "episode": 12,
+  "number": 71,
+  "title hisp": "Marge contra el Monorriel",
+  "title eng": "Marge vs. the Monorail",
+  "air_date": "14 de enero",
+  "year": 1993
+ },
+ {
+  "id": 413,
+  "season": 4,
+  "episode": 13,
+  "number": 72,
+  "title hisp": "La elección de Selma",
+  "title eng": "Selma's Choice",
+  "air_date": "21 de enero",
+  "year": 1993
+ },
+ {
+  "id": 414,
+  "season": 4,
+  "episode": 14,
+  "number": 73,
+  "title hisp": "Hermano mayor, hermano menor",
+  "title eng": "Brother from the Same Planet",
+  "air_date": "4 de febrero",
+  "year": 1993
+ },
+ {
+  "id": 415,
+  "season": 4,
+  "episode": 15,
+  "number": 74,
+  "title hisp": "Yo amo a Lisa",
+  "title eng": "I Love Lisa",
+  "air_date": "11 de febrero",
+  "year": 1993
+ },
+ {
+  "id": 416,
+  "season": 4,
+  "episode": 16,
+  "number": 75,
+  "title hisp": "La promesa",
+  "title eng": "Duffless",
+  "air_date": "18 de febrero",
+  "year": 1993
+ },
+ {
+  "id": 417,
+  "season": 4,
+  "episode": 17,
+  "number": 76,
+  "title hisp": "La última salida a Springfield",
+  "title eng": "Last Exit to Springfield",
+  "air_date": "11 de marzo",
+  "year": 1993
+ },
+ {
+  "id": 418,
+  "season": 4,
+  "episode": 18,
+  "number": 77,
+  "title hisp": "A esto hemos llegado",
+  "title eng": "So It's Come To This: A Simpsons Clip Show",
+  "air_date": "1 de abril",
+  "year": 1993
+ },
+ {
+  "id": 419,
+  "season": 4,
+  "episode": 19,
+  "number": 78,
+  "title hisp": "El intermedio",
+  "title eng": "The Front",
+  "air_date": "15 de abril",
+  "year": 1993
+ },
+ {
+  "id": 420,
+  "season": 4,
+  "episode": 20,
+  "number": 79,
+  "title hisp": "El día del garrote",
+  "title eng": "Whacking Day",
+  "air_date": "29 de abril",
+  "year": 1993
+ },
+ {
+  "id": 421,
+  "season": 4,
+  "episode": 21,
+  "number": 80,
+  "title hisp": "Marge en Cadenas",
+  "title eng": "Marge in Chains",
+  "air_date": "6 de mayo",
+  "year": 1993
+ },
+ {
+  "id": 422,
+  "season": 4,
+  "episode": 22,
+  "number": 81,
+  "title hisp": "El Drama de Krusty",
+  "title eng": "Krusty Gets Kancelled",
+  "air_date": "13 de mayo",
+  "year": 1993
+ },
+ {
+  "id": 501,
+  "season": 5,
+  "episode": 1,
+  "number": 82,
+  "title hisp": "El cuarteto de Homero",
+  "title eng": "Homer's Barbershop Quartet",
+  "air_date": "30 de septiembre",
+  "year": 1993
+ },
+ {
+  "id": 502,
+  "season": 5,
+  "episode": 2,
+  "number": 83,
+  "title hisp": "Cabo de miedosos",
+  "title eng": "Cape Feare",
+  "air_date": "7 de octubre",
+  "year": 1993
+ },
+ {
+  "id": 503,
+  "season": 5,
+  "episode": 3,
+  "number": 84,
+  "title hisp": "Homero va a la universidad",
+  "title eng": "Homer Goes to College",
+  "air_date": "14 de octubre",
+  "year": 1993
+ },
+ {
+  "id": 504,
+  "season": 5,
+  "episode": 4,
+  "number": 85,
+  "title hisp": "El oso de Burns",
+  "title eng": "Rosebud",
+  "air_date": "21 de octubre",
+  "year": 1993
+ },
+ {
+  "id": 505,
+  "season": 5,
+  "episode": 5,
+  "number": 86,
+  "title hisp": "Los Simpson: Especial de noche de brujas IV",
+  "title eng": "Treehouse of Horror IV",
+  "air_date": "28 de octubre",
+  "year": 1993
+ },
+ {
+  "id": 506,
+  "season": 5,
+  "episode": 6,
+  "number": 87,
+  "title hisp": "Marge, la rebelde",
+  "title eng": "Marge on the Lam",
+  "air_date": "4 de noviembre",
+  "year": 1993
+ },
+ {
+  "id": 507,
+  "season": 5,
+  "episode": 7,
+  "number": 88,
+  "title hisp": "Filosofía bartiana",
+  "title eng": "Bart's Inner Child",
+  "air_date": "11 de noviembre",
+  "year": 1993
+ },
+ {
+  "id": 508,
+  "season": 5,
+  "episode": 8,
+  "number": 89,
+  "title hisp": "Exploradores a fuerza",
+  "title eng": "Boy-Scoutz N the Hood",
+  "air_date": "18 de noviembre",
+  "year": 1993
+ },
+ {
+  "id": 509,
+  "season": 5,
+  "episode": 9,
+  "number": 90,
+  "title hisp": "La última tentación de Homero",
+  "title eng": "The Last Temptation of Homer",
+  "air_date": "9 de diciembre",
+  "year": 1993
+ },
+ {
+  "id": 510,
+  "season": 5,
+  "episode": 10,
+  "number": 91,
+  "title hisp": "Springfield próspero o el problema del juego",
+  "title eng": "$pringfield (Or, How I Learned to Stop Worrying and Love Legalized Gambling)",
+  "air_date": "16 de diciembre",
+  "year": 1993
+ },
+ {
+  "id": 511,
+  "season": 5,
+  "episode": 11,
+  "number": 92,
+  "title hisp": "Homero detective",
+  "title eng": "Homer the Vigilante",
+  "air_date": "6 de enero",
+  "year": 1994
+ },
+ {
+  "id": 512,
+  "season": 5,
+  "episode": 12,
+  "number": 93,
+  "title hisp": "Bart se hace famoso",
+  "title eng": "Bart Gets Famous",
+  "air_date": "3 de febrero",
+  "year": 1994
+ },
+ {
+  "id": 513,
+  "season": 5,
+  "episode": 13,
+  "number": 94,
+  "title hisp": "Homero y Apu",
+  "title eng": "Homer and Apu",
+  "air_date": "10 de febrero",
+  "year": 1994
+ },
+ {
+  "id": 514,
+  "season": 5,
+  "episode": 14,
+  "number": 95,
+  "title hisp": "Lisa contra la Baby Malibú",
+  "title eng": "Lisa vs. Malibu Stacy",
+  "air_date": "17 de febrero",
+  "year": 1994
+ },
+ {
+  "id": 515,
+  "season": 5,
+  "episode": 15,
+  "number": 96,
+  "title hisp": "Homero en el espacio profundo",
+  "title eng": "Deep Space Homer",
+  "air_date": "24 de febrero",
+  "year": 1994
+ },
+ {
+  "id": 516,
+  "season": 5,
+  "episode": 16,
+  "number": 97,
+  "title hisp": "Homero ama a Flanders",
+  "title eng": "Homer Loves Flanders",
+  "air_date": "17 de marzo",
+  "year": 1994
+ },
+ {
+  "id": 517,
+  "season": 5,
+  "episode": 17,
+  "number": 98,
+  "title hisp": "Bart gana un elefante",
+  "title eng": "Bart Gets an Elephant",
+  "air_date": "31 de marzo",
+  "year": 1994
+ },
+ {
+  "id": 518,
+  "season": 5,
+  "episode": 18,
+  "number": 99,
+  "title hisp": "El heredero de Burns",
+  "title eng": "Burns' Heir",
+  "air_date": "14 de abril",
+  "year": 1994
+ },
+ {
+  "id": 519,
+  "season": 5,
+  "episode": 19,
+  "number": 100,
+  "title hisp": "La canción de Skinner",
+  "title eng": "Sweet Seymour Skinner's Baadasssss Song",
+  "air_date": "28 de abril",
+  "year": 1994
+ },
+ {
+  "id": 520,
+  "season": 5,
+  "episode": 20,
+  "number": 101,
+  "title hisp": "El niño que sabía demasiado",
+  "title eng": "The Boy Who Knew Too Much",
+  "air_date": "5 de mayo",
+  "year": 1994
+ },
+ {
+  "id": 521,
+  "season": 5,
+  "episode": 21,
+  "number": 102,
+  "title hisp": "El amante de Lady Bouvier",
+  "title eng": "Lady Bouvier's Lover",
+  "air_date": "12 de mayo",
+  "year": 1994
+ },
+ {
+  "id": 522,
+  "season": 5,
+  "episode": 22,
+  "number": 103,
+  "title hisp": "Secretos de un buen matrimonio",
+  "title eng": "Secrets of a Successful Marriage",
+  "air_date": "19 de mayo",
+  "year": 1994
+ },
+ {
+  "id": 601,
+  "season": 6,
+  "episode": 1,
+  "number": 104,
+  "title hisp": "El diabólico Bart",
+  "title eng": "Bart of Darkness",
+  "air_date": "4 de septiembre",
+  "year": 1994
+ },
+ {
+  "id": 602,
+  "season": 6,
+  "episode": 2,
+  "number": 105,
+  "title hisp": "La rival de Lisa",
+  "title eng": "Lisa's Rival",
+  "air_date": "11 de septiembre",
+  "year": 1994
+ },
+ {
+  "id": 603,
+  "season": 6,
+  "episode": 3,
+  "number": 106,
+  "title hisp": "Recuerdos de amor",
+  "title eng": "Another Simpsons Clip Show",
+  "air_date": "25 de septiembre",
+  "year": 1994
+ },
+ {
+  "id": 604,
+  "season": 6,
+  "episode": 4,
+  "number": 107,
+  "title hisp": "La tierra de Tomy y Daly",
+  "title eng": "Itchy & Scratchy Land",
+  "air_date": "2 de octubre",
+  "year": 1994
+ },
+ {
+  "id": 605,
+  "season": 6,
+  "episode": 5,
+  "number": 108,
+  "title hisp": "El regreso de Bob Patiño",
+  "title eng": "Sideshow Bob Roberts",
+  "air_date": "9 de octubre",
+  "year": 1994
+ },
+ {
+  "id": 606,
+  "season": 6,
+  "episode": 6,
+  "number": 109,
+  "title hisp": "El especial de noche de brujas de Los Simpson Nº 5",
+  "title eng": "Treehouse of Horror V",
+  "air_date": "30 de octubre",
+  "year": 1994
+ },
+ {
+  "id": 607,
+  "season": 6,
+  "episode": 7,
+  "number": 110,
+  "title hisp": "La novia de Bart",
+  "title eng": "Bart's Girlfriend",
+  "air_date": "6 de noviembre",
+  "year": 1994
+ },
+ {
+  "id": 608,
+  "season": 6,
+  "episode": 8,
+  "number": 111,
+  "title hisp": "Lisa y los deportes",
+  "title eng": "Lisa on Ice",
+  "air_date": "13 de noviembre",
+  "year": 1994
+ },
+ {
+  "id": 609,
+  "season": 6,
+  "episode": 9,
+  "number": 112,
+  "title hisp": "Homero el malo",
+  "title eng": "Homer Badman",
+  "air_date": "27 de noviembre",
+  "year": 1994
+ },
+ {
+  "id": 610,
+  "season": 6,
+  "episode": 10,
+  "number": 113,
+  "title hisp": "El abuelo y la ineficiencia romántica",
+  "title eng": "Grampa vs. Sexual Inadequacy",
+  "air_date": "4 de diciembre",
+  "year": 1994
+ },
+ {
+  "id": 611,
+  "season": 6,
+  "episode": 11,
+  "number": 114,
+  "title hisp": "Miedo a volar",
+  "title eng": "Fear of Flying",
+  "air_date": "18 de diciembre",
+  "year": 1994
+ },
+ {
+  "id": 612,
+  "season": 6,
+  "episode": 12,
+  "number": 115,
+  "title hisp": "Homero el grande",
+  "title eng": "Homer the Great",
+  "air_date": "8 de enero",
+  "year": 1995
+ },
+ {
+  "id": 613,
+  "season": 6,
+  "episode": 13,
+  "number": 116,
+  "title hisp": "Y con Maggie son tres",
+  "title eng": "And Maggie Makes Three",
+  "air_date": "22 de enero",
+  "year": 1995
+ },
+ {
+  "id": 614,
+  "season": 6,
+  "episode": 14,
+  "number": 117,
+  "title hisp": "El cometa de Bart",
+  "title eng": "Bart's Comet",
+  "air_date": "5 de febrero",
+  "year": 1995
+ },
+ {
+  "id": 615,
+  "season": 6,
+  "episode": 15,
+  "number": 118,
+  "title hisp": "Homie, el payaso",
+  "title eng": "Homie the Clown",
+  "air_date": "12 de febrero",
+  "year": 1995
+ },
+ {
+  "id": 616,
+  "season": 6,
+  "episode": 16,
+  "number": 119,
+  "title hisp": "Bart contra Australia",
+  "title eng": "Bart vs. Australia",
+  "air_date": "19 de febrero",
+  "year": 1995
+ },
+ {
+  "id": 617,
+  "season": 6,
+  "episode": 17,
+  "number": 120,
+  "title hisp": "Homero contra Patty y Selma",
+  "title eng": "Homer vs. Patty and Selma",
+  "air_date": "26 de febrero",
+  "year": 1995
+ },
+ {
+  "id": 618,
+  "season": 6,
+  "episode": 18,
+  "number": 121,
+  "title hisp": "Una estrella estrellada",
+  "title eng": "A Star Is Burns",
+  "air_date": "5 de marzo",
+  "year": 1995
+ },
+ {
+  "id": 619,
+  "season": 6,
+  "episode": 19,
+  "number": 122,
+  "title hisp": "La boda de Lisa",
+  "title eng": "Lisa's Wedding",
+  "air_date": "19 de marzo",
+  "year": 1995
+ },
+ {
+  "id": 620,
+  "season": 6,
+  "episode": 20,
+  "number": 123,
+  "title hisp": "Un galgo llamado Monty",
+  "title eng": "Two Dozen and One Greyhounds",
+  "air_date": "9 de abril",
+  "year": 1995
+ },
+ {
+  "id": 621,
+  "season": 6,
+  "episode": 21,
+  "number": 124,
+  "title hisp": "Lucha educativa",
+  "title eng": "The PTA Disbands",
+  "air_date": "16 de abril",
+  "year": 1995
+ },
+ {
+  "id": 622,
+  "season": 6,
+  "episode": 22,
+  "number": 125,
+  "title hisp": "Por la ciudad de Springfield",
+  "title eng": "Round Springfield",
+  "air_date": "30 de abril",
+  "year": 1995
+ },
+ {
+  "id": 623,
+  "season": 6,
+  "episode": 23,
+  "number": 126,
+  "title hisp": "Contacto Springfield",
+  "title eng": "The Springfield Connection",
+  "air_date": "7 de mayo",
+  "year": 1995
+ },
+ {
+  "id": 624,
+  "season": 6,
+  "episode": 24,
+  "number": 127,
+  "title hisp": "El limón de Troya",
+  "title eng": "Lemon of Troy",
+  "air_date": "14 de mayo",
+  "year": 1995
+ },
+ {
+  "id": 625,
+  "season": 6,
+  "episode": 25,
+  "number": 128,
+  "title hisp": "¿Quién mató al Sr. Burns? (primera parte)",
+  "title eng": "Who Shot Mr. Burns?",
+  "air_date": "21 de mayo",
+  "year": 1995
+ }
+]
